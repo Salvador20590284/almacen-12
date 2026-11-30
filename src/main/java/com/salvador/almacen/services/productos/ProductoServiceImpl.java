@@ -66,6 +66,7 @@ public class ProductoServiceImpl implements ProductoService{
                 .map(productoMapper::entidadAResponse)
                 .toList();
     }
+
     @Override
     @Transactional(readOnly = true)
     public ProductoResponse obtenerPorId(Long id) {
